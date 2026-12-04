@@ -989,10 +989,15 @@
       "timestamp": "2026-12-02T00:00:00Z",
       "count": 4,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-03T00:00:00Z",
+      "count": 6,
+      "uniques": 5
     }
   ],
   "totals": {
-    "count": 1797,
-    "uniques": 1157
+    "count": 1803,
+    "uniques": 1162
   }
 }
