@@ -999,10 +999,15 @@
       "timestamp": "2026-12-04T00:00:00Z",
       "count": 8,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-05T00:00:00Z",
+      "count": 5,
+      "uniques": 5
     }
   ],
   "totals": {
-    "count": 1811,
-    "uniques": 1167
+    "count": 1816,
+    "uniques": 1172
   }
 }
