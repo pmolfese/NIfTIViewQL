@@ -1019,10 +1019,15 @@
       "timestamp": "2026-12-08T00:00:00Z",
       "count": 5,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-09T00:00:00Z",
+      "count": 38,
+      "uniques": 18
     }
   ],
   "totals": {
-    "count": 1866,
-    "uniques": 1204
+    "count": 1904,
+    "uniques": 1222
   }
 }
